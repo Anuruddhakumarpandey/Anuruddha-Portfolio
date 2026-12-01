@@ -20,13 +20,13 @@ export const skillGroups = [
 
 export const projects = [
   {
-    number: "01",
-    name: "Nexus ERP",
-    type: "Full-stack ERP application",
-    description: "A business operations platform with employee management, inventory tracking, authentication, and transaction modules.",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL"],
-    note: "Live demo and repository links can be added once their public URLs are available."
-  },
+  number: "01",
+  name: "Savyant Inventory Management System",
+  type: "Full-Stack Development | Technical Assignment",
+  description: "Developed a full-stack inventory management application to streamline business operations, including product and customer management, stock tracking, sales order processing, and reporting. Implemented secure admin authentication and REST APIs for managing order workflows.",
+  stack: ["Python", "Flask", "MySQL", "REST APIs", "HTML", "CSS", "JavaScript"],
+  note: "Implemented and tested core inventory workflows, including order creation, confirmation, cancellation, stock updates, and CSV data import. Successfully passed all 9 automated test cases."
+},
   {
     number: "02",
     name: "Django Blogging System",
