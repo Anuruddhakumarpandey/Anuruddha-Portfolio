@@ -25,7 +25,9 @@ export const projects = [
   type: "Full-Stack Development | Technical Assignment",
   description: "Developed a full-stack inventory management application to streamline business operations, including product and customer management, stock tracking, sales order processing, and reporting. Implemented secure admin authentication and REST APIs for managing order workflows.",
   stack: ["Python", "Flask", "MySQL", "REST APIs", "HTML", "CSS", "JavaScript"],
-  note: "Implemented and tested core inventory workflows, including order creation, confirmation, cancellation, stock updates, and CSV data import. Successfully passed all 9 automated test cases."
+  note: "Implemented and tested core inventory workflows, including order creation, confirmation, cancellation, stock updates, and CSV data import. Successfully passed all 9 automated test cases.",
+  demo: "https://savyant-inventory-management-ug2f-5cxkq14nl-my-project-a7a1.vercel.app/",
+  github: "https://github.com/Anuruddhakumarpandey/Savyant_Inventory_Management",
 },
   {
     number: "02",
@@ -41,7 +43,10 @@ export const projects = [
     type: "AI-powered career assistant",
     description: "A responsive chatbot that uses the Google Gemini API to answer coding, interview preparation, resume, and career-related queries. Flask backend deployed on Render and frontend on Vercel.",
     stack: ["Python", "Flask", "JavaScript", "HTML", "CSS", "MySQL", "Gemini API"],
-    note: "Add the public live-demo URL when ready."
+    note: "Add the public live-demo URL when ready.",
+    demo: "https://career-ai-chatbot-7cfz1onjs-my-project-a7a1.vercel.app/",
+    github: "https://github.com/Anuruddhakumarpandey/career-ai-chatbot",
+     
   }
 ];
 
